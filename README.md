@@ -5,7 +5,7 @@
 <h1 align="center">Moneta</h1>
 <p align="center"><strong>Grow what you earn.</strong><br>
 A friendly personal finance app for anyone, anywhere. It runs entirely in your browser.</p>
-<p align="center"><a href="https://iftakhan.github.io/moneta/"><strong>Open the live app →</strong></a></p>
+<p align="center"><a href="https://iftakhan.github.io/Moneta/"><strong>Open the live app →</strong></a></p>
 
 <p align="center">
   <img src="assets/screenshot-dark.jpg" width="49%" alt="Moneta overview in dark mode">
