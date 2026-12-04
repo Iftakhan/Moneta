@@ -20,21 +20,21 @@ A friendly personal finance app for anyone, anywhere. It runs entirely in your b
   - **Everywhere else** gets a general plan built from globally available options such as savings accounts, bonds, index funds and gold, so anyone can use it.
 - **Talk to the advisor.** A step-by-step guide that sets up your profile, logs spending, builds goals, runs a risk quiz and teaches short money lessons.
 - **Make it a habit.** Earn XP, grow a money plant, keep a streak, unlock badges, take on weekly challenges and fill goal jars.
-- **Light, dark or auto.** iOS-style frosted glass in both themes, on desktop and phone.
+- **Light, dark or auto.** A clean, flat design with one orange accent, on desktop and phone.
 
 ## Your data stays with you
 
 Moneta has no server and no account. Everything you enter is saved in your browser's local storage on your own device, and nothing is collected or sent anywhere. Clearing your browser data removes it, so use **Export backup** in **Profile & data** to keep a copy.
 
-The only outside request is the Chart.js library, loaded from cdnjs.
+The only outside requests load the Inter font from Google Fonts and the Chart.js library from cdnjs. They see an ordinary web request but none of your data.
 
 ## Run it
 
 It's a single file, with no build step.
 
 ```bash
-git clone https://github.com/Iftakhan/moneta.git
-cd moneta
+git clone https://github.com/Iftakhan/Moneta.git
+cd Moneta
 open index.html        # or double-click it
 ```
 
@@ -44,12 +44,12 @@ open index.html        # or double-click it
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
-Your app will be live at `https://Iftakhan.github.io/moneta/`.
+Your app will be live at `https://iftakhan.github.io/Moneta/`.
 
 ## Project structure
 
 ```
-moneta/
+Moneta/
 ├── index.html      # the whole app: markup, styles and script
 ├── assets/         # logo and screenshots for this README
 ├── LICENSE
@@ -63,7 +63,7 @@ Moneta is for learning and planning. It is not licensed financial advice. Rates 
 ## Credits
 
 Designed and built by [Ifta Khan](https://www.linkedin.com/in/md-iftakharul-islam-9069a7156/).
-Background photo from Unsplash. Charts by [Chart.js](https://www.chartjs.org/).
+Charts by [Chart.js](https://www.chartjs.org/).
 
 ## License
 
