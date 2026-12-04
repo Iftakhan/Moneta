@@ -4,7 +4,7 @@
 
 <h1 align="center">Moneta</h1>
 <p align="center"><strong>Grow what you earn.</strong><br>
-A friendly personal finance app that runs entirely in your browser.</p>
+A friendly personal finance app for anyone, anywhere. It runs entirely in your browser.</p>
 <p align="center"><a href="https://iftakhan.github.io/moneta/"><strong>Open the live app →</strong></a></p>
 
 <p align="center">
@@ -15,7 +15,9 @@ A friendly personal finance app that runs entirely in your browser.</p>
 ## What it does
 
 - **Track spending.** Log expenses and income in seconds with the quick-add button, or just type "spent 450 on rickshaw" to the advisor.
-- **Grow your savings.** Get a savings and investment mix based on your country, risk comfort and time horizon. Bangladesh is covered in depth (Sanchayapatra, FDR, DPS, DSE, gold), with projections of what your money could become.
+- **Works in any country.** Pick your country and Moneta builds an investment plan for you: how much to keep as an emergency fund and how to split the rest between safe savings, fixed deposits, stocks and gold. The split is based on your age, risk comfort, time horizon and any debt, with projections of what your money could grow to.
+  - **Detailed local plans** for Bangladesh, India, Pakistan, the United Arab Emirates, the United Kingdom and the United States, using real local options (for example Sanchayapatra, FDR and DPS in Bangladesh, PPF in India, ISAs in the UK and 401(k)s in the US), local currency and local tax tips.
+  - **Everywhere else** gets a general plan built from globally available options such as savings accounts, bonds, index funds and gold, so anyone can use it.
 - **Talk to the advisor.** A step-by-step guide that sets up your profile, logs spending, builds goals, runs a risk quiz and teaches short money lessons.
 - **Make it a habit.** Earn XP, grow a money plant, keep a streak, unlock badges, take on weekly challenges and fill goal jars.
 - **Light, dark or auto.** iOS-style frosted glass in both themes, on desktop and phone.
